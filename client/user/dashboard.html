@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="card">
+      <div class="row space">
+        <div>
+          <h2>Student Dashboard</h2>
+          <div class="muted" id="who"></div>
+        </div>
+        <div class="row">
+          <span class="pill">Student</span>
+          <button class="btn" id="logoutBtn">Log out</button>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <div class="nav">
+        <a href="#items">Available Items</a>
+        <a href="#myreq">My Requests</a>
+      </div>
+    </header>
+
+    <main class="grid2" style="margin-top:16px">
+      <section class="card" id="items">
+        <div class="row space">
+          <h2>Available Items</h2>
+          <span class="pill" id="itemsCount"></span>
+        </div>
+        <p class="muted">User Story #2: View available items</p>
+
+        <div class="hr"></div>
+
+        <table class="table" id="itemsTable">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Stock</th>
+              <th class="right">Request</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <div class="msg" id="itemMsg" aria-live="polite"></div>
+      </section>
+
+      <section class="card" id="myreq">
+        <div class="row space">
+          <h2>My Requests</h2>
+          <span class="pill" id="reqCount"></span>
+        </div>
+        <p class="muted">User Story #3 & #4: Request + Return borrowed items</p>
+
+        <div class="hr"></div>
+
+        <table class="table" id="reqTable">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Status</th>
+              <th class="right">Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <div class="msg" id="reqMsg" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./user.js"></script>
+</body>
+</html>

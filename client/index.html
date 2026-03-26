@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Inventory System</title>
+  <link rel="stylesheet" href="./css/styles.css"/>
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">SI</div>
+        <div>
+          <h1>Student Inventory</h1>
+          <p class="muted">Minimal inventory + requests + approvals</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid2">
+      <section class="card">
+        <h2>Log in</h2>
+        <p class="muted">Use your account to access inventory tools.</p>
+
+        <form id="loginForm" class="form">
+          <label class="field">
+            <span>Email</span>
+            <input type="email" id="loginEmail" placeholder="you@email.com" required />
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input type="password" id="loginPass" placeholder="••••••••" required />
+          </label>
+
+          <button class="btn primary" type="submit">Log in</button>
+          <div id="loginMsg" class="msg" aria-live="polite"></div>
+
+          <div class="hint">
+            <strong>Demo accounts:</strong><br/>
+            Admin: <code>admin@school.com</code> / <code>admin123</code><br/>
+            Student: <code>student@school.com</code> / <code>student123</code>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Sign up (Student)</h2>
+        <p class="muted">Create a student account (admin is pre-made).</p>
+
+        <form id="signupForm" class="form">
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" id="name" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" id="email" placeholder="you@email.com" required />
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input type="password" id="pass" placeholder="Create password" minlength="6" required />
+          </label>
+
+          <button class="btn" type="submit">Create account</button>
+          <div id="signupMsg" class="msg" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+
+    
+  </div>
+
+  <script type="module" src="./js/db.js"></script>
+  <script type="module" src="./js/auth.js"></script>
+</body>
+</html>
